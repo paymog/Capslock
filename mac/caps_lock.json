@@ -976,6 +976,26 @@
               "shell_command": "open -a 'Ghostty'"
             }
           ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "k",
+            "modifiers": {
+              "mandatory": [
+                "left_command",
+                "right_command",
+                "right_control",
+                "right_shift",
+                "right_option"
+              ]
+            }
+          },
+          "to": [
+            {
+              "shell_command": "open -a 'Grok Bot'"
+            }
+          ]
         }
       ]
     },
